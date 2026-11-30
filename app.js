@@ -5,7 +5,7 @@ const classRate = document.querySelector('.rate');
 const classComment = document.querySelector('.comment');
 
 function testFunction(thisRate, thisEl) {
-  document.getElementById('rate').innerHTML = `Ваша оценка: ${thisRate}`;
+  document.getElementById('rate').textContent = `Ваша оценка: ${thisRate}`;
   thisEl.parentNode.classList.add('disabled');
   classRate.style.display = 'block';
 
@@ -21,7 +21,7 @@ function testFunction(thisRate, thisEl) {
 function commentFunction(thisComment) {
   if (thisComment !== null) {
     classComment.style.display = 'block';
-    document.getElementById('comment').innerHTML = `Ваш комментарий: ${thisComment}`;
+    document.getElementById('comment').textContent = `Ваш комментарий: ${thisComment}`;
     button.style.display = 'none';
     input.style.display = 'none';
   }
@@ -30,8 +30,8 @@ function commentFunction(thisComment) {
 (function clicked() {
   const prevRate = localStorage.getItem('myRate');
   const comment = localStorage.getItem('comment');
-  if (prevRate !== undefined && prevRate !== null) {
-    const thisInput = document.getElementById(`star-${prevRate}`);
+  const thisInput = document.getElementById(`star-${prevRate}`);
+  if (thisInput !== null) {
     thisInput.checked = true;
     testFunction(prevRate, thisInput);
     commentFunction(comment);
@@ -40,6 +40,9 @@ function commentFunction(thisComment) {
 
 div.addEventListener('click', (e) => {
   const clickedEl = e.target;
+  // Клик по подписи или по пустому месту блока оценкой не считается:
+  // после клика по звезде браузер отдельно присылает событие от radio.
+  if (!clickedEl.matches('input')) return;
   const rate = e.target.value;
   localStorage.setItem('myRate', rate);
   testFunction(rate, clickedEl);
