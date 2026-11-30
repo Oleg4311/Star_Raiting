@@ -41,8 +41,8 @@ npx eslint app.js
 
 ## Что поправлено позже
 
-В 2026 году с помощью Claude Code: клик мимо звёзд больше не записывает оценку `undefined` и не вызывает ошибку при следующей загрузке; оценка и комментарий выводятся как текст, а не как HTML; указан язык страницы и заголовок вкладки; добавлено это описание. Исходное состояние отмечено тегом `original`.
+В 2026 году: клик мимо звёзд больше не записывает оценку `undefined` и не вызывает ошибку при следующей загрузке; оценка и комментарий выводятся как текст, а не как HTML; указан язык страницы и заголовок вкладки; добавлено это описание. Исходное состояние отмечено тегом `original`.
 
 ## English
 
-A small vanilla HTML/CSS/JS star rating widget (February 2023). Ratings of 1–3 reveal a comment field; the rating and comment are kept in `localStorage` only, there is no backend. No build step: open `index.html`. Known limitations: no reset, no keyboard selection, no automated tests. Small fixes and this README were added in 2026 with Claude Code; the original state is tagged `original`.
+A small vanilla HTML/CSS/JS star rating widget (February 2023). Ratings of 1–3 reveal a comment field; the rating and comment are kept in `localStorage` only, there is no backend. No build step: open `index.html`. Known limitations: no reset, no keyboard selection, no automated tests. Small fixes and this README were added in 2026; the original state is tagged `original`.
