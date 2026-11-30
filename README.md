@@ -2,7 +2,7 @@
 
 Небольшая страница на чистом HTML, CSS и JavaScript: пользователь ставит оценку от 1 до 5, а при низкой оценке может написать, что улучшить. Сделана 3 февраля 2023 года (по датам коммитов), автор: Олег ([Oleg4311](https://github.com/Oleg4311)), full-stack разработчик.
 
-**Демо (GitHub Pages):** https://oleg4311.github.io/Star_Raiting/
+**Демо (GitHub Pages):** https://oleg4311.github.io/star-rating-widget/
 
 ![Виджет после оценки и комментария](docs/screenshot.png)
 
